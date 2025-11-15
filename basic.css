@@ -1,0 +1,30 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+.main{
+    height:100%;
+    width:100%;
+    /* background:linear-gradient(to right bottom,red,yellow); */
+    background-color: skyblue;
+    display:grid;
+    grid-template-columns:200px 200px;
+    grid-template-rows:200px 200px;
+    /* grid-template-columns:20% 20% 20% 20%;
+    grid-template-rows:20% 20% 20% 20%;
+    align-items:center;
+    justify-items:center; */
+    justify-content: center;
+    align-content: center;
+} 
+.div1{
+    height:200px;
+    width:200px;
+    background-color:crimson;
+    border:2px solid black;
+}
